@@ -1,26 +1,17 @@
-CALIFORNIA ROLEPLAY HANDBOOK
-============================
+CALIFORNIA ROLEPLAY HANDBOOK - UPDATED FILES
 
-UPLOAD THESE FILES TO YOUR PUBLIC GITHUB REPOSITORY:
+Upload the contents of this folder to the ROOT of your GitHub repository:
 - index.html
+- staff-login.html
 - style.css
 - script.js
 - assets/logo.png
 
-GITHUB PAGES:
-1. Open your repository -> Add file -> Upload files.
-2. Upload the CONTENTS of this folder (not the ZIP file).
-3. Commit changes to the main branch.
-4. Open Settings -> Pages.
-5. Under Build and deployment choose "Deploy from a branch".
-6. Choose branch "main" and folder "/ (root)", then Save.
-7. Your site will appear at:
-   https://YOUR-USERNAME.github.io/REPOSITORY-NAME/
+Then GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
 
 IMPORTANT:
-This is a starter handbook. Review all rules and replace the notes/placeholders
-with your server's officially approved policies before publishing. GitHub Pages
-is public; do not put passwords, private reports or confidential staff details
-on this website.
-
-Discord invite currently set to: https://discord.gg/3YkUQx7a9J
+- This version includes the rules and staff policies you supplied.
+- The phrase "Roblox and Discord Terms of Service" has been kept exactly as supplied. Since this is a FiveM server, review whether it should instead refer to FiveM/Cfx.re and Discord terms.
+- Staff Login is a placeholder information page, NOT a working login. GitHub Pages is static hosting and cannot securely authenticate staff or protect private pages. A real login requires a backend/authentication service such as Discord OAuth with server-side role checks.
+- © 2027 California Roleplay — All Rights Reserved.
+- Discord invite: https://discord.gg/3YkUQx7a9J
